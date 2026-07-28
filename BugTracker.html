@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Bug Tracker</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+ 
+
+</head>
+
+<body>
+
+<h3>Press To Create A Bug-Ticket</h3>
+<button type="submit" id="1btn" onclick="backToDashboard()" class="back-btn">Back</button>
+
+    <script>
+        function backToDashboard() {
+            alert("Back to the Dashboard");
+            window.location.href = "BugTrackerPage.html";
+        }
+    </script>
+
+  <button id="createTicketButton">Create</button>
+
+  <div id="filterContainer">
+    <label for="filterProgress">Filter by Progress:</label>
+    <select id="filterSelect">
+      <option value="all">All</option>
+      <option value="resolved">Resolved</option>
+      <option value="open">Open</option>
+      <option value="overdue">Overdue</option>
+    </select>
+  </div>
+  <label id="severity">Severity</label>
+  <label id="progreslabel"> Open/Overdue/Resolved</label>
+
+  <div id="ticketContainer"></div>
+
+</body>
+<script src="BugtackerScript.js"> </script>
+
+</html>

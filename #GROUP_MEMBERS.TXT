@@ -1,0 +1,19 @@
+Group Members - Kimberly Tadiwanashe Karonga (577641) 
+
+                Nicolaas Tjaart Spangenberg(577565)   
+
+                Kuhlekonke Kawunda(578459)
+
+                Rivoningo Sebetola(577951)
+
+
+---Work Responsibilties---
+
+Kimberly-Created Dashboard UI design, Sign-up, sign-in design and functions.
+
+Nicolaas-Responsible for the tickets and their functionality
+
+Kuhlekonke- Created the projects and collaborated in the people for the bug tracker
+
+Rivoningo-Collaborated in the UI design and functions for creating people for the bug tracker.
+

@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins");
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "poppins";
+
+}
+body{
+    animation: transitionIn 0.75s;
+}
+@keyframes transitionIn{
+
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+h2 {
+    margin-top: 10px;
+    
+    color: rgb(219, 59, 240);
+    text-decoration: none;
+ }
+ h3 {
+    margin-top: 10px;
+    
+    color: rgb(147, 77, 233);
+ }
+
+section{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    background: url(wizard.gifs/wizard9.gif)no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.container {
+    color: aliceblue;
+    font-size: 21px;
+    position: relative;
+    height: 575px;
+    width: 400px;
+    border: 2px solid rgba(107, 143, 241, 0.356);
+    border-radius: 8px;
+    background: #c697d859;
+    display: flex;
+    flex-direction: column; /* Set the flex-direction to column */
+    justify-content: flex-start; /* Align items from top to bottom */
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    max-width: 400px;
+    
+    
+}
+p{
+    margin-top: 50px;
+}
+
+#btn{
+   
+    width: 50%;
+    height: 50px;
+    padding: 10px 22px;
+    background:  rgb(172, 82, 199);
+    color: rgb(244, 252, 251);
+    text-decoration: none;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 550;
+    font-size: 16px;
+    box-shadow: 0 0 5px   rgb(225, 186, 243),
+    0 0 25px  rgb(225, 186, 243) ;
+   margin-top: 70px;
+   
+
+
+}
+#btn:hover{
+    box-shadow: 0 0 5px  ,
+    0 0 25px  rgb(225, 186, 243) , 0 0 25px  rgb(225, 186, 243), 0 0 5px   rgb(225, 186, 243), 0 0 10px   rgb(225, 186, 243);
+
+}
+
+
+.random{
+
+    font-size: 15px;
+}

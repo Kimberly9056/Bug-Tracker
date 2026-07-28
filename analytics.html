@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="analytics.css">
+    <title>Analytics Page</title>
+</head>
+<body>
+    <div class="container-wrapper">
+        <div class="container">
+            <div class="progress-circular">
+                <span class="value">0%</span>
+            </div>
+            <div class="text">Enter number of projects Pending</div>
+            <div class="btn">
+                <input type="text" autofocus>
+                <button>Enter</button>
+            </div>
+        </div>
+    
+        <div class="container">
+            <div class="progress-circular">
+                <span class="value">0%</span>
+            </div>
+            <div class="text">Enter number of projects In-Progress </div>
+            <div class="btn">
+                <input type="text" autofocus>
+                <button>Enter</button>
+            </div>
+        </div>
+    
+        <div class="container">
+            <div class="progress-circular">
+                <span class="value">0%</span>
+            </div>
+            <div class="text">Enter number of projects In-Review</div>
+            <div class="btn">
+                <input type="text" autofocus>
+                <button>Enter</button>
+            </div>
+        </div>
+    
+        <div class="container">
+            <div class="progress-circular">
+                <span class="value">0%</span>
+            </div>
+            <div class="text">Enter number of projects Completed</div>
+            <div class="btn">
+                <input type="text" autofocus>
+                <button>Enter</button>
+            </div>
+          
+        </div>
+       
+    </div>
+    
+    <button type="submit" id="1btn" onclick="backToDashboard()" class="back-btn">Back</button>
+
+    <script>
+        function backToDashboard() {
+            alert("Back to the Dashboard");
+            window.location.href = "BugTrackerPage.html";
+        }
+    </script>
+
+    
+    <script src="analytics.js"></script>
+</body>
+</html>
+

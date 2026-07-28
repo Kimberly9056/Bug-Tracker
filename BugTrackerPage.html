@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href = "BugTrackerPage.css" >
+    <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Bug Tracker</title>
+</head>
+<body>
+
+<section  id="sidebar">
+
+    <a href="#" class="brand">
+        <i class="fas fa-hat-wizard" style="color: rgb(217, 245, 226)"></i>
+        <span class="text"> The "Confused" Web Wizards</span>
+    </a>
+   <ul class="side-menu top">
+    <li class="active">
+        <a href="#" onclick="showContent('bug-Report')" >
+            <i class='bx bxs-bug'></i>
+            <span class="text">Bug Report</span>
+        </a>
+    </li>
+    <li>
+        <a href="#" onclick="showContent('create')">
+            <i class='bx bx-plus' ></i>
+            <span class="text">Projects</span>
+        </a>
+    </li>
+    <li>
+        <a href="#" onclick="showContent('web-Developers')">
+            <i class='bx bx-bot'></i>
+            <span class="text">People</span>
+        </a>
+    </li>
+    <li>
+        <a href="#" onclick="showContent('analytics')">
+            <i class='bx bx-doughnut-chart' ></i>
+            <span class="text">Analytics</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#" onclick="showContent('team')">
+            <i class='bx bx-group'></i>
+            <span class="text">Team</span>
+        </a>
+    </li>
+
+   
+   
+   </ul>
+
+   
+
+   <ul class="side-menu">
+    
+
+        <li onclick="logout()" >
+
+        <a href="#" class="logout">
+            <i class='bx bx-log-out'></i>
+            <span class="text">Logout</span>
+        </a>
+    </li>
+   </ul>
+
+   
+
+
+</section>
+
+<section id="content">
+
+    <nav>
+        <i class='bx bx-menu'></i>
+        <a href="#" class="nav-link"></a>
+        <form action="#">
+            <div class="form-input">
+
+                <input type="search" placeholder="Search..." id="searchInput">
+                <button type="submit"  class="search-btn" ><i class='bx bx-search' ></i>   </button>
+            </div>
+           
+
+        </form>
+<label id="dark-change"></label>
+        
+        
+
+
+    </nav>
+
+
+</section>
+<div id="dashboard-content">
+   
+ <div> 
+<script src= "BugTrackerPage.js"></script> 
+<script src= "content.js"></script> 
+<script  src="team.js"></script>
+<script>
+    function openAnalytics() {
+      window.location.href = 'analytics.html';
+    }
+  </script>
+  <script>
+    function openProjects() {
+      window.location.href = 'Projects.html';
+    }
+  </script>
+  <script>
+    function openBugReport() {
+      window.location.href = 'BugTracker.html';
+    }
+  </script>
+  <script>
+    function openViewPeople() {
+      window.location.href = 'last.html';
+    }
+  </script>
+
+<script>
+    
+    function logout() {
+       
+        alert("Logged out successfully!");
+        window.location.href = "signIn.html";
+    }
+</script>
+    <script>
+        let content = document.getElementsByTagName('body')[0];
+        let darkMode = document.getElementById('dark-change');
+        darkMode.addEventListener('click', function(){
+            darkMode.classList.toggle('active');
+            content.classList.toggle('night');
+        })
+    </script>
+   
+</body>
+</html>
